@@ -5,16 +5,21 @@ This is an Android app project build with IBM Worklight and is based on Google m
 Following are the screenshots for AroundMe app:
 
 **1.Navigation**
-![sp](http://s15.postimg.org/wnayw3s17/res_List.png)
+
+![sp](http://s15.postimg.org/xe3p1vuej/dir.png)
 
 **2.Categories**
-![Snapshots](http://postimg.org/image/8yvh0tvhj/)
+
+![sp](http://s15.postimg.org/89cooguy3/categories.png)
 
 **3.Search Results(List View)**
-![Snapshots](http://postimg.org/image/7ha0p9qqv/)
+
+![sp](http://s15.postimg.org/wnayw3s17/res_List.png)
 
 **4.Search Results(Map view)**
-![Snapshots](http://postimg.org/image/5gjh4fulj/)
+
+![sp](http://s15.postimg.org/pnwwwqs2z/res_Map.png)
 
 **Sorting options**
-![Snapshots](http://postimg.org/image/evzchncmf/)
+
+![sp](http://s15.postimg.org/d46dmqt9n/sort.png)
