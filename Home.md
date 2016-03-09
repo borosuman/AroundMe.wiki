@@ -12,6 +12,8 @@ Following are the screenshots for AroundMe app:
 
 ![sp](http://s15.postimg.org/xe3p1vuej/dir.png)
 
+***
+
 **2.Categories**
 
 ![sp](http://s15.postimg.org/89cooguy3/categories.png)
