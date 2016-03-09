@@ -2,6 +2,10 @@
 
 This is an Android app project build with IBM Worklight and is based on Google maps API.The main function of this app is for searching nearby useful places like atm,restaurant,movie theater,pub,cafe,bank and gas station.The User interface is build with HTML,CSS and JQuery Mobile Library.
 
+
+***
+
+
 Following are the screenshots for AroundMe app:
 
 **1.Navigation**
@@ -20,6 +24,6 @@ Following are the screenshots for AroundMe app:
 
 ![sp](http://s15.postimg.org/pnwwwqs2z/res_Map.png)
 
-**Sorting options**
+**5.Sorting options**
 
 ![sp](http://s15.postimg.org/d46dmqt9n/sort.png)
